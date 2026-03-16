@@ -1,0 +1,5 @@
+{
+  "name": "Cognitive Drift Detector",
+  "description": "An AI-powered system that analyzes student explanations to estimate cognitive learning states, focus, and clarity using NLP and behavioral signals.",
+  "requestFramePermissions": ["microphone"]
+}
