@@ -25,4 +25,5 @@ export interface TrendData {
   drift_level: string;
   suggestion: string;
   input_type: string;
+  reference_concept?: string | null;
 }
